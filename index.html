@@ -52,7 +52,7 @@ radial-gradient(40% 30% at 8% 82%,rgba(212,175,55,.07),transparent 65%),#000}
 #nav.hide{transform:translateY(-110%)}
 .nav-in{width:min(1220px,100% - 36px);margin:0 auto;display:flex;align-items:center;gap:26px;padding:14px 0}
 .nav-brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:900;letter-spacing:.22em;font-size:12.5px;text-transform:uppercase}
-.nav-brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid var(--line);transition:transform .5s var(--ease)}
+.nav-brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid var(--line);transition:transform .5s var(--ease);animation:logoRock 4s ease-in-out infinite;box-shadow:0 0 18px rgba(212,175,55,.45)}
 .nav-brand:hover img{transform:rotate(-8deg) scale(1.08)}
 .nav-links{display:flex;gap:26px;margin-left:auto}
 .nav-links a{color:var(--soft);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;position:relative;padding:6px 0;transition:color .25s}
@@ -76,11 +76,14 @@ section+section::before{content:"";position:absolute;top:0;left:50%;transform:tr
 .hero-bgword{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);z-index:0;font-weight:900;font-size:clamp(120px,26vw,380px);letter-spacing:.02em;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(212,175,55,.16);white-space:nowrap;pointer-events:none;will-change:transform}
 .hero .wrap{position:relative;z-index:2}
 .hero-inner{max-width:920px;margin:0 auto}
-.hero-logo-wrap{position:relative;width:196px;height:196px;margin:0 auto;animation:floaty 6s ease-in-out infinite}
-.hero-logo-wrap::before{content:"";position:absolute;inset:-13px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 62%,var(--gold2) 78%,transparent 92%);animation:spin 5.5s linear infinite;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px))}
+.hero-logo-wrap{position:relative;width:196px;height:196px;margin:0 auto;animation:logoFloat 4.5s ease-in-out infinite}
+.hero-logo-wrap::before{content:"";position:absolute;inset:-13px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 62%,var(--gold2) 78%,transparent 92%);animation:spin 3.2s linear infinite;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px))}
 .hero-logo-wrap::after{content:"";position:absolute;inset:-26px;border-radius:50%;border:1px dashed rgba(212,175,55,.35);animation:spinR 26s linear infinite}
-.hero-logo{width:196px;height:196px;border-radius:50%;object-fit:cover;display:block;border:1px solid var(--line);background:#000;box-shadow:0 30px 70px rgba(0,0,0,.8),0 0 70px rgba(212,175,55,.28)}
+.hero-logo{width:196px;height:196px;border-radius:50%;object-fit:cover;display:block;border:1px solid var(--line);background:#000;box-shadow:0 30px 70px rgba(0,0,0,.8),0 0 70px rgba(212,175,55,.28);animation:logoGlow 3s ease-in-out infinite}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+@keyframes logoFloat{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-18px) rotate(1.2deg)}}
+@keyframes logoGlow{0%,100%{transform:scale(1);filter:brightness(1);box-shadow:0 30px 70px rgba(0,0,0,.8),0 0 45px rgba(212,175,55,.30)}50%{transform:scale(1.045);filter:brightness(1.18);box-shadow:0 34px 80px rgba(0,0,0,.85),0 0 105px rgba(212,175,55,.75)}}
+@keyframes logoRock{0%,100%{transform:rotate(-5deg) scale(1)}50%{transform:rotate(5deg) scale(1.07)}}
 @keyframes spin{to{transform:rotate(360deg)}}@keyframes spinR{to{transform:rotate(-360deg)}}
 .hero-role{margin:34px 0 0;font-weight:800;letter-spacing:.42em;text-transform:uppercase;font-size:12px;color:var(--gold)}
 h1{font-weight:900;text-transform:uppercase;line-height:.94;letter-spacing:-.015em;font-size:clamp(52px,10.5vw,124px);margin:20px 0 0;text-shadow:0 18px 50px rgba(0,0,0,.7)}
