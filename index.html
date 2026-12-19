@@ -1648,20 +1648,36 @@ html{scroll-behavior:auto}#intro{display:none}#particles,.orb{display:none}
         }
       })();
     </script>
-  <script defer src="assets-chunk-1.js"></script>
-<script defer src="assets-chunk-2.js"></script>
-<script defer src="assets-chunk-3.js"></script>
-<script defer src="assets-chunk-4.js"></script>
-<script defer src="assets-chunk-5.js"></script>
-<script defer src="assets-chunk-6.js"></script>
 <script>
-document.addEventListener('DOMContentLoaded',function(){
-  var A=window.__A||{};
-  function resolve(p){var n=p.replace(/^assets\//,'');var v=A[n];if(v&&v.indexOf('data:')!==0)v=A[v];return v||p;}
-  document.querySelectorAll('img[src^="assets/"]').forEach(function(el){el.src=resolve(el.getAttribute('src'));});
-  document.querySelectorAll('[data-full^="assets/"]').forEach(function(el){el.setAttribute('data-full',resolve(el.getAttribute('data-full')));});
-  document.querySelectorAll('link[href^="assets/"]').forEach(function(el){el.href=resolve(el.getAttribute('href'));});
-});
+(function(){
+  var loaded={},pending=['assets-chunk-2.js','assets-chunk-3.js','assets-chunk-4.js','assets-chunk-6.js'];
+  function resolveAll(){
+    var A=window.__A||{};
+    function resolve(p){var n=p.replace(/^assets\//,'');var v=A[n];if(v&&v.indexOf('data:')!==0)v=A[v];return v&&v.indexOf('data:')===0?v:null;}
+    document.querySelectorAll('img[src^="assets/"]').forEach(function(el){var v=resolve(el.getAttribute('src'));if(v)el.src=v;});
+    document.querySelectorAll('[data-full^="assets/"]').forEach(function(el){var v=resolve(el.getAttribute('data-full'));if(v)el.setAttribute('data-full',v);});
+    document.querySelectorAll('link[href^="assets/"]').forEach(function(el){var v=resolve(el.getAttribute('href'));if(v)el.href=v;});
+  }
+  function load(src,done){
+    if(loaded[src]){if(done)done();return;}
+    loaded[src]=1;
+    var t=document.createElement('script');t.src=src;t.defer=true;
+    t.onload=function(){resolveAll();if(done)done();};
+    t.onerror=function(){if(done)done();};
+    document.body.appendChild(t);
+  }
+  function loadRest(){
+    if(!pending.length)return;
+    load(pending.shift(),function(){setTimeout(loadRest,60);});
+  }
+  // Hero-critical chunks first (logo + aliases/Meet Aneel), rest after first paint / on scroll.
+  load('assets-chunk-1.js',function(){load('assets-chunk-5.js');});
+  var started=false;
+  function start(){if(started)return;started=true;loadRest();}
+  window.addEventListener('scroll',start,{passive:true,once:true});
+  window.addEventListener('load',function(){setTimeout(start,1800);});
+  setTimeout(start,4000);
+})();
 </script>
 </body>
 </html>
