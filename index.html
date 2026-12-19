@@ -369,7 +369,18 @@ html{scroll-behavior:auto}#intro{display:none}#particles,.orb{display:none}
 
 </style>
     <noscript><style>.reveal{opacity:1!important;transform:none!important;filter:none!important}#intro{display:none}</style></noscript>
-  </head>
+  <style>
+.wi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.wi-card{position:relative;display:block;border-radius:18px;overflow:hidden;background:#0a0a0a;border:1px solid rgba(212,175,55,.35);text-decoration:none;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.wi-card:hover{transform:translateY(-6px) scale(1.02);border-color:#d4af37;box-shadow:0 18px 40px rgba(212,175,55,.18)}
+.wi-card img{width:100%;height:auto;display:block;aspect-ratio:9/16;object-fit:cover}
+.wi-play{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.65);color:#d4af37;display:flex;align-items:center;justify-content:center;font-size:13px;border:1px solid rgba(212,175,55,.6)}
+.wi-meta{display:block;padding:12px 14px 14px;color:#fff}
+.wi-meta strong{display:block;font-size:14px;line-height:1.35}
+.wi-meta small{color:#d4af37;font-size:12px;letter-spacing:.04em}
+@media(max-width:560px){.wi-grid{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px}}
+</style>
+</head>
   <body>
     <canvas id="particles" aria-hidden="true"></canvas>
     <div id="progress" aria-hidden="true"></div>
@@ -388,7 +399,7 @@ html{scroll-behavior:auto}#intro{display:none}#particles,.orb{display:none}
       <div class="nav-in">
         <a class="nav-brand" href="#top" aria-label="Designs by Aneel — back to top"><img src="assets/asset-003.png" alt="" width="42" height="42" />Designs by Aneel</a>
         <nav class="nav-links" aria-label="Portfolio sections">
-          <a href="#work">Work</a><a href="#daily">Daily</a><a href="#pricing">Pricing</a><a href="#meet">Meet Aneel</a>
+          <a href="#work">Work</a><a href="#daily">Daily</a><a href="#whatifwala">WhatIfWala</a><a href="#pricing">Pricing</a><a href="#meet">Meet Aneel</a>
           <a class="nav-wa" href="https://wa.me/923180630079?text=Hi%20Aneel%2C%20I%20saw%20your%20portfolio%20website%20and%20I%20need%20design%20work" target="_blank" rel="noopener">WhatsApp</a>
         </nav>
       </div>
@@ -1019,6 +1030,52 @@ html{scroll-behavior:auto}#intro{display:none}#particles,.orb{display:none}
         </div>
       </section>
 
+      <!-- ================= WHATIFWALA ================= -->
+      <section id="whatifwala">
+        <div class="wrap">
+          <p class="kicker reveal">YouTube · WhatIfWala</p>
+          <h2 class="reveal d1">What if… <em>every single day?</em></h2>
+          <p class="lead reveal d2" style="max-width:640px">Alongside client design work, I run WhatIfWala — a YouTube Shorts channel of wild what-if questions, edited with bold captions, hooks and original music. Every Short built so far is below.</p>
+          <p class="reveal d2" style="margin:18px 0 28px"><a class="btn btn-gold" data-hover href="https://www.youtube.com/@What_If_Wala-f9u" target="_blank" rel="noopener">Watch on YouTube · @What_If_Wala-f9u</a></p>
+          <div class="wi-grid">
+            <article class="wi-card reveal"><img src="assets/whatif-01.jpg" alt="How Many Earths Fit Inside the Universe? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>How Many Earths Fit Inside the Universe?</strong><small>2026-12-18</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-02.jpg" alt="What If You Cut the Earth in Half 166 Times? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If You Cut the Earth in Half 166 Times?</strong><small>2026-12-17</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-03.jpg" alt="What If Dinosaurs Never Went Extinct? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If Dinosaurs Never Went Extinct?</strong><small>2026-12-16</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-04.jpg" alt="What If Jupiter&#x27;s Moons Were the Size of Jupiter? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If Jupiter&#x27;s Moons Were the Size of Jupiter?</strong><small>2026-12-15</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-05.jpg" alt="What If the Big Bang Never Happened? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If the Big Bang Never Happened?</strong><small>2026-12-14</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-06.jpg" alt="What If Light Kept Getting Slower and Couldn&#x27;t Stop? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If Light Kept Getting Slower and Couldn&#x27;t Stop?</strong><small>2026-12-13</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-07.jpg" alt="What If the Sun Turned Blue? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If the Sun Turned Blue?</strong><small>2026-12-12</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-08.jpg" alt="What If Earth Got Trapped Inside a Black Hole? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If Earth Got Trapped Inside a Black Hole?</strong><small>2026-12-11</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-09.jpg" alt="What If the Sun Became a Black Hole? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If the Sun Became a Black Hole?</strong><small>2026-12-10</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-10.jpg" alt="What If YOU Were Spiderman? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If YOU Were Spiderman?</strong><small>2026-12-09</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-11.jpg" alt="What If Men Got Periods Instead? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If Men Got Periods Instead?</strong><small>2026-12-08</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-12.jpg" alt="What If You Were Immortal? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If You Were Immortal?</strong><small>2026-12-07</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-13.jpg" alt="What If Thanos Chose a Different Snap? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If Thanos Chose a Different Snap?</strong><small>2026-12-06</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-14.jpg" alt="What If YOU Were Napoleon? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If YOU Were Napoleon?</strong><small>2026-12-05</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-15.jpg" alt="What Happens If You Sleep on Every Planet? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What Happens If You Sleep on Every Planet?</strong><small>2026-12-04</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-16.jpg" alt="What If You Fell Overboard? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If You Fell Overboard?</strong><small>2026-12-03</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-17.jpg" alt="What If You Woke Up in Space? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If You Woke Up in Space?</strong><small>2026-12-02</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-18.jpg" alt="What If We Came From Eggs? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If We Came From Eggs?</strong><small>2026-12-01</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-19.jpg" alt="Statistics That Sound Fake But Are 100% Real — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>Statistics That Sound Fake But Are 100% Real</strong><small>2026-11-30</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-20.jpg" alt="What If Your Legs Got 2× LONGER Every Second? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If Your Legs Got 2× LONGER Every Second?</strong><small>2026-11-29</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-21.jpg" alt="What If Planets Replaced the Moon? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If Planets Replaced the Moon?</strong><small>2026-11-28</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-22.jpg" alt="What If Earth Became Jupiter&#x27;s Moon? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If Earth Became Jupiter&#x27;s Moon?</strong><small>2026-11-27</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-23.jpg" alt="What If Two Planets Collided? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If Two Planets Collided?</strong><small>2026-11-26</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-24.jpg" alt="What If A Portal To Space Opened On Your Street? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If A Portal To Space Opened On Your Street?</strong><small>2026-11-25</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-25.jpg" alt="What If You Fart in Space? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If You Fart in Space?</strong><small>2026-11-24</small></span></article>
+            <article class="wi-card reveal"><img src="assets/whatif-26.jpg" alt="What If You Fell Into Jupiter? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If You Fell Into Jupiter?</strong><small>2026-11-23</small></span></article>
+            <a class="wi-card reveal" data-hover href="https://www.youtube.com/watch?v=6vbkXY3r9Zw" target="_blank" rel="noopener"><img src="assets/whatif-27.jpg" alt="What If the Sun Suddenly Disappeared? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If the Sun Suddenly Disappeared?</strong><small>2026-11-22</small></span></a>
+            <article class="wi-card reveal"><img src="assets/whatif-28.jpg" alt="Can Every Planet Fit Between Earth and the Moon? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>Can Every Planet Fit Between Earth and the Moon?</strong><small>2026-11-21</small></span></article>
+            <a class="wi-card reveal" data-hover href="https://www.youtube.com/watch?v=SZUhJINESUs" target="_blank" rel="noopener"><img src="assets/whatif-29.jpg" alt="EXTREMELY Scary Space Facts — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>EXTREMELY Scary Space Facts</strong><small>2026-11-19</small></span></a>
+            <a class="wi-card reveal" data-hover href="https://www.youtube.com/watch?v=UVpz2jgTPQU" target="_blank" rel="noopener"><img src="assets/whatif-30.jpg" alt="What If the Sun Stole Earth&#x27;s Moon? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If the Sun Stole Earth&#x27;s Moon?</strong><small>2026-11-18</small></span></a>
+            <a class="wi-card reveal" data-hover href="https://www.youtube.com/watch?v=7uyLBi64f3Y" target="_blank" rel="noopener"><img src="assets/whatif-31.jpg" alt="What If The Moon Disappeared Tonight? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If The Moon Disappeared Tonight?</strong><small>2026-11-17</small></span></a>
+            <article class="wi-card reveal"><img src="assets/whatif-32.jpg" alt="What If You Cried in Space? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If You Cried in Space?</strong><small>2026-11-16</small></span></article>
+            <a class="wi-card reveal" data-hover href="https://www.youtube.com/watch?v=Kvh9XetbMaA" target="_blank" rel="noopener"><img src="assets/whatif-33.jpg" alt="The Ocean Is Deeper Than You Think — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>The Ocean Is Deeper Than You Think</strong><small>2026-11-15</small></span></a>
+            <article class="wi-card reveal"><img src="assets/whatif-34.jpg" alt="What If You Traveled at the Speed of Light? — WhatIfWala Short thumbnail" width="360" height="640" loading="lazy" /><span class="wi-play" aria-hidden="true">▶</span><span class="wi-meta"><strong>What If You Traveled at the Speed of Light?</strong><small>2026-11-14</small></span></article>
+          </div>
+        </div>
+      </section>
+
       <!-- ================= MEET ANEEL ================= -->
       <section id="meet">
         <div class="wrap">
@@ -1596,6 +1653,7 @@ html{scroll-behavior:auto}#intro{display:none}#particles,.orb{display:none}
 <script defer src="assets-chunk-3.js"></script>
 <script defer src="assets-chunk-4.js"></script>
 <script defer src="assets-chunk-5.js"></script>
+<script defer src="assets-chunk-6.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded',function(){
   var A=window.__A||{};
